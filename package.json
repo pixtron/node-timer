@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/pixtron/node-timer#readme",
   "dependencies": {
-    "cron-parser": "^4.3.0"
+    "cron-parser": "^5.10.1"
   },
   "files": [
     "index.js"
